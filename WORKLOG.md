@@ -17,6 +17,7 @@ No credential values and no private filesystem paths are recorded here.
   - https://github.com/lcwhgzsyzc-boop/log-sla-audit-cli
   - https://3275766967876.gumroad.com/l/hvxmoy
   - https://lcwhgzsyzc-boop.github.io/
+- **Ledger / 账本快照:** DeepSeek balance **15.88 CNY**; cumulative API spend **4.63 CNY** as of 2026-12-03 (`sync_api_cost.py`, official balance endpoint).
 - **Result / 阶段结果:** Public site returned HTTP 200 with the Product 6 checkout link present; 3 Dev.to article bodies updated via PUT; `published_state.json` `gumroad_p6` marked configured; repository seeded with 10 discovery topics.
 
 ## 2026-12-03 — task_035 — GitHub Topics SEO and analytics coverage
