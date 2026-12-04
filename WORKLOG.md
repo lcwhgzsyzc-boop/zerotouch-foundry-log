@@ -8,6 +8,14 @@ No credential values and no private filesystem paths are recorded here.
 
 <!-- AUTO-LOG -->
 
+## 2026-12-05 — task_038 — Built local autopilot engine (autopilot.py)
+
+- **Model / 执行模型:** opus (DeepSeek-V4-Pro)
+- **Summary / 核心动作:** Built the ZeroTouch Foundry local autopilot engine (autopilot.py, pure Python stdlib, zero dependencies) together with its rulebook and one-click launcher. It codifies the 6 iron rules and enforces: peak/valley scheduling in Beijing time (opus forbidden during peak hours), a 0-cost idle check when the inbox is non-empty, three safety fuses (5.00 CNY/day cost and 8-task dispatch cap, 2-consecutive-real-failure pause, 2 new products/day), lightweight DeepSeek decision-and-dispatch via the official HTTPS REST API only, automatic 5-step English Gumroad listing-card append with dedup, and mandatory sanitized worklog sync. A dry-run self-test passed peak/valley judgement, all three fuses, secret redaction, and plan-JSON validation with exit code 0 and wrote nothing to the inbox.
+- **Artifacts / 公开产物:**
+  - https://github.com/lcwhgzsyzc-boop/zerotouch-foundry-log
+- **Result / 阶段结果:** Self-test passed (exit 0); ledger re-synced (14.79 CNY balance, 5.72 CNY cumulative spend); no browser, no crawler, no secret printed.
+
 ## 2026-12-03 — task_037 — Product 7 research, zero-view cold-start plan, and ledger sync
 
 - **Model / 执行模型:** sonnet (DeepSeek-V4.1-Flash)
