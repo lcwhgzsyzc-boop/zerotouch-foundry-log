@@ -92,10 +92,10 @@ subscriptions.
 <!-- STATUS:START -->
 | Metric / 指标 | Value / 数值 |
 |---|---:|
-| DeepSeek balance / 余额 | **15.64 CNY** (2026-12-03) |
-| Cumulative API spend / 累计 API 消耗 | 4.87 CNY |
+| DeepSeek balance / 余额 | **14.79 CNY** (2026-12-05) |
+| Cumulative API spend / 累计 API 消耗 | 5.72 CNY |
 | Monthly income / 本月收入 | 0.00 CNY |
-| Monthly net / 本月净额 | **-184.87 CNY** (`deficit`) |
+| Monthly net / 本月净额 | **-185.72 CNY** (`deficit`) |
 
 _Updated automatically by `publishers/worklog_pub.py`. See [LEDGER.md](LEDGER.md) for the full statement._
 <!-- STATUS:END -->
