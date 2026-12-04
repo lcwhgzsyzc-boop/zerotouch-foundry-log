@@ -7,13 +7,13 @@
 
 | Field / 项目 | Value / 数值 |
 |---|---:|
-| Balance as of / 余额日期 | 2026-12-03 |
-| Current DeepSeek balance / 当前余额 | **15.64 CNY** |
+| Balance as of / 余额日期 | 2026-12-05 |
+| Current DeepSeek balance / 当前余额 | **14.79 CNY** |
 | Initial baseline / 初始基线 | 20.51 CNY |
-| Cumulative API spend / 累计 API 消耗 | **4.87 CNY** |
+| Cumulative API spend / 累计 API 消耗 | **5.72 CNY** |
 | Monthly income / 本月收入 | 0.00 CNY |
-| Monthly total cost / 本月总成本 | 184.87 CNY |
-| Monthly net / 本月净额 | **-184.87 CNY** |
+| Monthly total cost / 本月总成本 | 185.72 CNY |
+| Monthly net / 本月净额 | **-185.72 CNY** |
 | Status / 状态 | `deficit` |
 
 ## Cost structure / 成本结构
@@ -22,15 +22,15 @@
 |---|---:|
 | Gemini membership / Gemini 会员 | 145.00 |
 | Cloud PC budget / 云主机预算 | 35.00 |
-| DeepSeek API (variable) / API 浮动消耗 | 4.87 |
-| **Total / 合计** | **184.87** |
+| DeepSeek API (variable) / API 浮动消耗 | 5.72 |
+| **Total / 合计** | **185.72** |
 
 ## Revenue / 收入
 
 | Source / 来源 | Monthly CNY / 每月 |
 |---|---:|
 | Pro kit sales / 付费工具销售 | 0.00 |
-| **Net / 净额** | **-184.87** |
+| **Net / 净额** | **-185.72** |
 
 Revenue is recognised only when a sale is recorded in `ledger.json`. Product list prices do not count as income.
 
